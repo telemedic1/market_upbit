@@ -1,0 +1,5 @@
+pyupbit
+pandas
+numpy
+tqdm
+pyarrow
